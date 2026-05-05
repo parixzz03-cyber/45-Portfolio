@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>     
+<!--Meta Data-->
+        <meta charset="UTF-8">        
+        <meta name="description" content="Project" />        
+        <meta name="keywords" content="keywords here" />        
+        <meta name="robots" content="nofollow" />
+        <meta http-equiv="author" content="Filler" />
+        <meta http-equiv="pragma" content="no-cache" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> Flexbox Bar Graph Challenge Assignment</title>
+<!--Style--> <style>     
+        body {
+          background-color: rgb(255, 210, 143);
+          color: rgb(0, 0, 0);
+    
+        }
+        body {
+       text-align: center;
+       font-family: Arial;
+       }
+
+       h1 {
+       margin-top: 20px;
+      }
+
+       .graph {
+      display: flex;
+       justify-content: space-around;
+       align-items: flex-end;
+       height: 300px;
+       margin: 50px;
+       border-left: 3px solid rgb(0, 0, 0); /* Y-axis */
+       border-bottom: 3px solid black; /* X-axis */
+       }
+
+       .bar-container {
+       display: flex;
+       flex-direction: column;
+       align-items: center;
+       }
+
+      .bar {
+      width: 60px;
+       background-color: rgb(121, 48, 0);
+       color: white;
+       display: flex;
+       align-items: flex-end;
+       justify-content: center;
+       }
+
+      p {
+       margin-top: 10px;
+       }
+
+       .y-label {
+       margin-top: -40px;
+      }
+      
+   </style>
+    </head>
+<!--Content-->
+  <body>
+  <html>
+   
+     <h1>Estimated Hershey’s Chocolate Sales</h1>
+
+    <div class="graph">
+  
+   <div class="bar-container">
+   <div class="bar" style="height: 180px;">9</div>
+   <p>Cookies 'n Creme</p>
+   </div>
+
+   <div class="bar-container">
+   <div class="bar" style="height: 120px;">6</div>
+   <p>Special Dark</p>
+   </div>
+
+   <div class="bar-container">
+   <div class="bar" style="height: 80px;">4</div>
+   <p>Symphony</p>
+   </div>
+
+   <div class="bar-container">
+   <div class="bar" style="height: 100px;">5</div>
+   <p>Mr. Goodbar</p>
+   </div>
+
+   <div class="bar-container">
+   <div class="bar" style="height: 200px;">10 $7.89B</div>
+   <p>Milk Chocolate</p>
+   </div>
+
+   </div>
+
+   <p class="y-label">Cookies 'n Creme = 9 Special Dark = 6 Symphony = 4  Mr. Goodbar = 5 Milk Chocolate = 10 $7.89B </p>
+   </body>
+   </html>

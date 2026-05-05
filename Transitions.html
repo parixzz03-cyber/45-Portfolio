@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>     
+<!--Meta Data-->
+        <meta charset="UTF-8">        
+        <meta name="description" content="Project" />        
+        <meta name="keywords" content="keywords here" />        
+        <meta name="robots" content="nofollow" />
+        <meta http-equiv="author" content="Filler" />
+        <meta http-equiv="pragma" content="no-cache" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CSS Transitions</title>
+<!--Style--> <style>     
+    body{
+    font-family: Arial, sans-serif;
+    background:#d1cdcd;
+    text-align:center;
+ }
+
+.container{
+    margin:30px;
+    padding:20px;
+    background:white;
+    border-radius:10px;
+ }
+
+/* All Boxes Centered */
+.box1, .box2, .box3, .box4{
+  margin:auto;
+}
+
+/* Example 1 */
+.box1{
+    width:100px;
+    height:100px;
+    background:rgb(43, 255, 0);
+    transition:width 2s;
+ }
+
+.box1:hover{
+  width:300px;
+ }
+
+/* Example 2 */
+.box2{
+   width: 100px;
+  height: 100px;
+  background-color: red;
+  transition: width 2s, height 4s, background-color 3s;
+ }
+
+.box2:hover{
+  width: 300px;
+  height: 300px;
+  background-color: rgb(25, 0, 255);
+ }
+
+/* Example 3 */
+.box3{
+  width: 100px;
+  height: 100px;
+  background: rgb(142, 5, 92);
+  transition-property: width;
+  transition-duration: 5s;
+  transition-delay: 2s;
+ }
+
+.box3:hover{
+  width:300px;
+ }
+
+/* Timing Boxes */
+.box4{
+    width:100px;
+    height:50px;
+    background:rgb(250, 111, 5);
+    color:white;
+    line-height:50px;
+    transition:width 2s;
+    margin-bottom:10px;
+ }
+
+.box4:hover{
+  width:300px;
+ }
+
+ .box5{
+  width: 100px;
+  height: 100px;
+  background: rgb(255, 0, 212);
+  transition-property: width;
+  transition-duration: 5s;
+ }
+
+.box5:hover{
+  width:300px;
+ }
+
+
+ .box6{
+  width: 100px;
+  height: 100px;
+  background: rgb(243, 230, 1);
+  transition-property: width;
+  transition-duration: 2s;
+ }
+
+.box6:hover{
+  width:300px;
+ }
+
+ .box7{
+  width: 100px;
+  height: 100px;
+  background: red;
+  transition: width 2s;
+  transition-timing-function: linear;
+ }
+
+.box7:hover{
+  width:300px;
+ }
+
+
+
+.linear{
+  transition-timing-function:linear;
+ }
+
+.ease{
+  transition-timing-function:ease;
+ }
+
+.easein{
+ transition-timing-function:ease-in;
+ }
+
+ .easeout{
+  transition-timing-function:ease-out;
+ }
+
+.easeinout{
+  transition-timing-function:ease-in-out;
+ }
+  </style>
+  </head>
+<!--Content-->
+  <body>
+  <html>
+  <h1>CSS Transitions Examples</h1>
+
+ <div class="container">
+ <h2>The transition Property</h2>
+ <p>Hover over the div element below, to see the transition effect:</p>
+ <div class="box1"></div>
+ </div>
+
+ <div class="container">
+ <h2>The transition Property</h2>
+ <p>Hover over the div element below, to see the transition effect:</p>
+ <div class="box2"></div>
+ </div>
+
+ <div class="container">
+ <h2>The transition-delay Property</h2> 
+ <p>Hover over the div element below, to see the transition effect
+   (Note that the transition effect will wait 
+   2 seconds before starting):</p>
+ <div class="box3"></div>
+ </div>
+
+ <div class="container">
+ <h2>The transition-duration Property</h2>
+ <p>Hover over the div element below, to see the transition effect (the transition effect 
+  will lasts for 5 seconds):</p>
+ <div class="box5"></div>
+ </div>
+
+ <div class="container">
+ <h2>The transition-property Property</h2>
+ <p>Hover over the div element below, to 
+  see the transition effect:</p>
+ <div class="box6"></div>
+ </div>
+
+
+  <div class="container">
+ <h2>The transition-timing-function Property</h2>
+ <p> Hover over the div element below,
+   to see the transition effect: </p>
+ <div class="box7"></div>
+ </div>
+
+
+ <div class="container">
+ <h2>The transition-timing-function Property</h2>
+ <p>Hover over the div elements above,
+  to see the different transition effects.</p>
+
+ <div class="box4 linear"></div><br>
+ <div class="box4 ease"></div><br>
+ <div class="box4 easein"></div><br>
+ <div class="box4 easeout"></div><br>
+ <div class="box4 easeinout"></div>
+
+</div>
+ </html>
+</body>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>     
+<!--Meta Data-->
+        <meta charset="UTF-8">        
+        <meta name="description" content="Project" />        
+        <meta name="keywords" content="keywords here" />        
+        <meta name="robots" content="nofollow" />
+        <meta http-equiv="author" content="Filler" />
+        <meta http-equiv="pragma" content="no-cache" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title> forms project</title>
+<!--Style--> <style>     
+  * {
+  font-family: 'Montserrat', sans-serif;
+ }
+
+ body {
+  height: 80vh;
+  margin-top: 5rem;
+ background-color: rgb(158, 46, 46);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  padding: 10px;
+ }
+
+ .form {
+  background-color: #992929;
+  color: white;
+  border-radius: 5px;
+  padding: 15px 25px;
+  width: 80%;
+  margin: 0 auto;
+ }
+
+ .checkbox {
+  width: 20px;
+  align-content: center;
+  padding: 10px;
+  margin: 20px;
+ }
+
+ .first-section input {
+  width: 85%;
+  height: 25px;
+  margin-left: 5px;
+ }
+
+ .second-section input{
+  width: 80%;
+  height: 25px;
+  margin-left: 5px;
+ }
+
+ .form h1, p {
+  text-align: center;
+ }
+ button {
+  border: none;
+  color: white;
+  background: #bd2e15;
+  padding: 8px 25px;
+  border-radius: 5px;
+  display: block;
+  margin: 20px auto 10px auto;
+  width: 120px;
+ }
+
+ .second-section {
+  margin-top: 15px;
+ }
+
+ 
+
+ .terms {
+  margin-top: 15px;
+  display: flex;
+  align-items: center;
+  color: #ffffff;
+  background-color: rgb(163, 50, 50);
+ }
+  </style>
+  </head>
+<!--Content-->
+  <body>
+  <html>
+	   <div class="form">
+     <h1>Pizza Place Hiring Registration Form</h1>
+     <p>Complete this form to get a job at the pizza place restaurant. </p>
+  <form>
+<!-- Contact Details -->
+    <fieldset class="first-section">
+   <legend>Contact Details</legend>
+   <label for="name">Name</label>
+   <input autofocus type="text" id="name" name="name" autofocus placeholder="type here" autocomplete="on" required> <br><br>
+   <label for="email">Email</label>
+   <input type="email" id="email" placeholder="type here"> <br><br>
+   <label for="tel">Phone</label>
+    <input type="tel" id="tel" placeholder="type here"> <br><br>
+
+  
+
+
+    
+    </fieldset>
+<!-- Personal Information -->
+    <fieldset class="second-section">
+      <legend>Personal Information</legend>
+      <label for="dob">Birth Date</label>
+      <input type="date" id="dob"> <br><br>
+     <label for="gender">Gender </label>
+      <input list="genders" name="gender" id="gender">
+      
+     
+      <datalist id="genders">
+     <option value="female">
+      <option value="male">
+      <option value="other">
+        
+
+        
+       
+      </datalist><br><br>
+     <label for="tel">Why you want this job?</label>
+     <input type="tel" id="tel" placeholder=""> <br><br>
+      <label for="tel">Skills/Hobbies?</label>
+     <input type="tel" id="tel" placeholder=""> <br><br>
+      <label for="tel">Tell me about yourself?</label>
+     <input type="tel" id="tel" placeholder=""> <br><br>
+      <label for="tel">Have you ever worked before?</label>
+     <input type="tel" id="tel" placeholder=""> <br><br>
+     <label for="tel">Do you like pizzas?</label>
+     <input type="tel" id="tel" placeholder=""> <br><br>
+
+
+
+
+
+     </div>
+
+    </fieldset>
+<!-- Preferred Language -->
+     <div class="terms">
+      <input type="checkbox" id="scales" name="scales" class="checkbox">
+      <label for="scales">we take this job seriously we looking for hard workers, with a positive attitude, the hourly pay is $10 a hour I have read and agree to the terms and conditions</label>
+     </div>
+      
+     <button>Submit</button>
+     </div>
+
+
+
+   </html>
+</body>

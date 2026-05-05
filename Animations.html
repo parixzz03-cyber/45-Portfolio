@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-us">
+    <head>     
+<!--Meta Data-->
+        <meta charset="UTF-8">        
+        <meta name="description" content="Project" />        
+        <meta name="keywords" content="keywords here" />        
+        <meta name="robots" content="nofollow" />
+        <meta http-equiv="author" content="Filler" />
+        <meta http-equiv="pragma" content="no-cache" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>CSS Animations</title>
+<!--Style--> <style>     
+        *{
+    box-sizing:border-box;
+    margin:1%;
+    font-family:Arial;
+}
+
+body{
+    background:#dcc2c2;
+    text-align:center;
+    color: rgb(8, 7, 7);
+    font-family: cursive  ;
+}
+
+/* spacing for each section */
+div{
+    padding:15px;
+}
+
+/* CENTER ALL ELEMENTS */
+.box,
+.one, .two, .three, .four, .five, .six, .seven,
+.eight, .nine, .ten, .eleven, .twelve, .thirteen, .fifteen,
+#div1, #div2, #div3, #div4, #div5{
+    margin:10px auto;
+}
+
+/* ===== CSS Animation ===== */
+.one{
+    width:100px;
+    height:100px;
+    background:red;
+    animation: anim1 4s;
+}
+
+@keyframes anim1{
+    from {background:rgb(0, 8, 255);}
+    to {background:rgb(43, 214, 58);}
+}
+
+/* ===== CSS Animation ===== */
+.two{
+    width:100px;
+    height:100px;
+    background:rgb(215, 8, 108);
+    animation: anim2 4s;
+}
+
+@keyframes anim2{
+    0% {background:#0c0105;}
+    25% {background:#266a72;}
+    50% {background:#e8e00a;}
+    100% {background:#e08804;}
+}
+
+/* ===== CSS Animation ===== */
+.three{
+    width:100px;
+    height:100px;
+    background:rgb(248, 46, 188);
+    position:relative;
+    animation: anim3 4s;
+}
+
+@keyframes anim3{
+    0% {left:0; top:0;}
+    25% {left:200px; top:0;}
+    50% {left:200px; top:200px;}
+    75% {left:0; top:200px;}
+    100% {left:0; top:0;}
+}
+
+/* ===== animation-delay ===== */
+.four{
+    width:100px;
+    height:100px;
+    background:rgb(6, 248, 135);
+    position:relative;
+    animation: anim3 4s;
+    animation-delay:2s;
+}
+
+.five{
+    width:100px;
+    height:100px;
+    background:rgb(75, 6, 236);
+    position:relative;
+    animation: anim3 4s;
+    animation-delay:-2s;
+}
+
+/* ===== iteration count ===== */
+.six{
+    width:100px;
+    height:100px;
+    background:rgb(232, 178, 91);
+    position:relative;
+    animation: anim3 4s;
+    animation-iteration-count:3;
+}
+
+.seven{
+    width:100px;
+    height:100px;
+    background:rgb(245, 100, 100);
+    position:relative;
+    animation: anim3 4s infinite;
+}
+
+/* ===== TIMING FUNCTION (FIXED) ===== */
+#div1,#div2,#div3,#div4,#div5{
+    width:100px;
+    height:50px;
+    background:lightblue;
+    position:relative;
+    animation: anim4 4s infinite;
+}
+
+@keyframes anim4{
+    from {left:0;}
+    to {left:300px;}
+}
+
+#div1{animation-timing-function:linear;}
+#div2{animation-timing-function:ease;}
+#div3{animation-timing-function:ease-in;}
+#div4{animation-timing-function:ease-out;}
+#div5{animation-timing-function:ease-in-out;}
+
+/* ===== direction ===== */
+.eight{
+    width:100px;
+    height:100px;
+    background:mediumseagreen;
+    position:relative;
+    animation: anim3 4s reverse;
+}
+
+.nine{
+    width:100px;
+    height:100px;
+    background:wheat;
+    position:relative;
+    animation: anim3 4s alternate;
+}
+
+.ten{
+    width:100px;
+    height:100px;
+    background:orangered;
+    position:relative;
+    animation: anim3 4s alternate-reverse;
+}
+
+/* ===== fill-mode ===== */
+.eleven{
+    width:100px;
+    height:100px;
+    background:rebeccapurple;
+    position:relative;
+    animation: anim5 3s forwards;
+}
+
+@keyframes anim5{
+    from {top:0;}
+    to {top:200px; background:blue;}
+}
+
+.twelve{
+    width:100px;
+    height:100px;
+    background:gainsboro;
+    position:relative;
+    animation: anim6 3s backwards;
+}
+
+@keyframes anim6{
+    from {top:0; background:yellow;}
+    to {top:200px;}
+}
+
+.thirteen{
+    width:100px;
+    height:100px;
+    background:hotpink;
+    position:relative;
+    animation: anim7 3s 2s both;
+}
+
+@keyframes anim7{
+    from {top:0; background:yellow;}
+    to {top:200px; background:blue;}
+}
+
+/* ===== shorthand ===== */
+.fifteen{
+    width:100px;
+    height:100px;
+    background:lawngreen;
+    position:relative;
+    animation: anim3 5s linear 2s infinite alternate;
+}
+
+  </style>
+   </head>
+<!--Content-->
+  <body>
+  <html>
+  <h1>CSS Animation</h1>
+<div class="one"></div>
+<p>Note: When an animation is finished, it goes back to its original style.</p>
+
+<h1>CSS Animation</h1>
+<div class="two"></div>
+<p>Note: When an animation is finished, it goes back to its original style.</p>
+
+<h1>CSS Animation</h1>
+<div class="three"></div>
+<p>Note: When an animation is finished, it goes back to its original style.</p>
+
+<h1>CSS animation-delay Property</h1>
+<div class="four"></div>
+
+<h1>CSS animation-delay Property</h1>
+<div class="five"></div>
+
+<h1>CSS animation-iteration-count Property</h1>
+<div class="six"></div>
+
+<h1>CSS animation-iteration-count Property</h1>
+<div class="seven"></div>
+
+<h1>CSS animation-timing-function Property</h1>
+
+<div id="div1">linear</div>
+<div id="div2">ease</div>
+<div id="div3">ease-in</div>
+<div id="div4">ease-out</div>
+<div id="div5">ease-in-out</div>
+
+<h1>CSS animation-direction Property</h1>
+<div class="eight"></div>
+<div class="nine"></div>
+<div class="ten"></div>
+
+ <h1>CSS animation-fill-mode Property</h1>
+ <div class="eleven"></div>
+ <div class="twelve"></div>
+ <div class="thirteen"></div>
+
+ <h1>CSS Animation</h1>
+ <p>This example uses six of the animation properties:</p>
+ <div class="three"></div>
+
+ <h1>CSS Shorthand animation Property</h1>
+ <div class="fifteen"></div>
+
+  </html>
+</body>
